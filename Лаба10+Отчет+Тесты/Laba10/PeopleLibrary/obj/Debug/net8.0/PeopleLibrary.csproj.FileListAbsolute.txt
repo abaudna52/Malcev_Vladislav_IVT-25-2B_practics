@@ -1,0 +1,12 @@
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\bin\Debug\net8.0\PeopleLibrary.deps.json
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\bin\Debug\net8.0\PeopleLibrary.dll
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\bin\Debug\net8.0\PeopleLibrary.pdb
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.AssemblyInfoInputs.cache
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.AssemblyInfo.cs
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.csproj.CoreCompileInputs.cache
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.dll
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\refint\PeopleLibrary.dll
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLibrary.pdb
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\ref\PeopleLibrary.dll
+C:\Users\WWW\Desktop\Variant10_CSharp\PeopleLibrary\obj\Debug\net8.0\PeopleLi.381EF6A4.Up2Date
